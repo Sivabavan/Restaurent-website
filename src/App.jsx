@@ -1,10 +1,14 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import About from "./components/About";
+
 function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-blue-600">
-      <h1 className="text-5xl font-bold text-white">
-        J Hotel Website
-      </h1>
-    </div>
+    <>
+      <Navbar />
+      <Hero />
+      <About />
+    </>
   );
 }
 
