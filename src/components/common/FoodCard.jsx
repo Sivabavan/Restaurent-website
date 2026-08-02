@@ -1,25 +1,25 @@
-function FoodCard(props) {
+function FoodCard({ image, name, description, price }){
   return (
     <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
 
       <img
-        src={props.image}
-        alt={props.name}
+        src={image}
+        alt={name}
         className="w-full h-56 object-cover"
       />
 
       <div className="p-6">
 
         <h3 className="text-2xl font-bold">
-          {props.name}
+          {name}
         </h3>
 
         <p className="text-gray-600 mt-3">
-          {props.description}
+          {description}
         </p>
 
         <p className="text-red-600 font-bold text-xl mt-4">
-          Rs. {props.price}
+          Rs. {price}
         </p>
 
       </div>
