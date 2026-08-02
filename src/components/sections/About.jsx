@@ -1,5 +1,5 @@
-import Button from "./Button";
-import Container from "./Container";
+import Button from "../common/Button";
+import Container from "../common/Container";
 
 function About() {
   return (

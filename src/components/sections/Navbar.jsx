@@ -1,5 +1,5 @@
-import Container from "./Container";
-import logo from "../assets/logo.jpeg";
+import Container from "../common/Container";
+import logo from "../../assets/logo.jpeg";
 
 function Navbar() {
   return (
