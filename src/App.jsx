@@ -3,6 +3,7 @@ import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import FeaturedDishes from "./components/sections/FeaturedDishes";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
+import MenuSection from "./components/sections/MenuSection";
 
 function App() {
   return (
@@ -11,7 +12,8 @@ function App() {
       <Hero />
       <About />
       <FeaturedDishes />
-       <WhyChooseUs />
+      <WhyChooseUs />
+      <MenuSection />
     </>
   );
 }
