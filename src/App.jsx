@@ -5,6 +5,8 @@ import FeaturedDishes from "./components/sections/FeaturedDishes";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
 import MenuSection from "./components/sections/MenuSection";
 import GallerySection from "./components/sections/GallerySection";
+import ContactSection from "./components/sections/ContactSection";
+import Footer from "./components/sections/Footer";
 
 function App() {
   return (
@@ -16,6 +18,8 @@ function App() {
       <WhyChooseUs />
       <MenuSection />
       <GallerySection />
+      <ContactSection />
+      <Footer />
     </>
   );
 }

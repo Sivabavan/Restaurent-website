@@ -6,7 +6,7 @@ function GallerySection() {
   const [selectedImage, setSelectedImage] = useState(null);
 
   return (
-    <section className="py-24 bg-white">
+    <section id="gallery" className="py-24 bg-white">
       <Container>
 
         {/* Section Heading */}

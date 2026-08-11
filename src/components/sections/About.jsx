@@ -3,34 +3,34 @@ import Container from "../common/Container";
 
 function About() {
   return (
-    <section className="py-24 bg-white">
+    <section id="about" className="w-full bg-white py-16 sm:py-20 lg:py-24">
       <Container>
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
           {/* Left Side - Image */}
-          <div>
+          <div className="min-w-0 w-full">
             <img
               src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=900"
               alt="J Hotel Interior"
-              className="rounded-2xl shadow-lg w-full"
+              className="w-full h-auto object-cover rounded-2xl shadow-lg"
             />
           </div>
 
           {/* Right Side - Content */}
-          <div>
+          <div className="min-w-0 w-full">
 
-            <p className="text-red-600 uppercase font-semibold tracking-widest">
+            <p className="text-red-600 uppercase font-semibold tracking-widest text-sm sm:text-base">
               About Us
             </p>
 
             <h2
-              className="text-4xl lg:text-5xl font-bold mt-4"
+              className="text-4xl sm:text-5xl lg:text-5xl font-bold leading-tight mt-4"
               style={{ fontFamily: "Playfair Display" }}
             >
               A Tradition of Taste & Hospitality
             </h2>
 
-            <p className="mt-6 text-gray-600 leading-8">
+            <p className="mt-6 text-gray-600 text-base sm:text-lg leading-7 sm:leading-8">
               J Hotel is one of the well-known restaurants in Jaffna,
               offering a warm atmosphere, delicious meals, and exceptional
               hospitality. Whether you're enjoying a family dinner,
@@ -38,30 +38,40 @@ function About() {
               we strive to make every visit memorable.
             </p>
 
+            {/* Features */}
             <div className="mt-8 space-y-4">
 
               <div className="flex items-center gap-3">
-                <span className="text-green-600 text-xl">✔</span>
+                <span className="text-green-600 text-xl flex-shrink-0">
+                  ✔
+                </span>
                 <p>Fresh & Quality Ingredients</p>
               </div>
 
               <div className="flex items-center gap-3">
-                <span className="text-green-600 text-xl">✔</span>
+                <span className="text-green-600 text-xl flex-shrink-0">
+                  ✔
+                </span>
                 <p>Comfortable Family Dining</p>
               </div>
 
               <div className="flex items-center gap-3">
-                <span className="text-green-600 text-xl">✔</span>
+                <span className="text-green-600 text-xl flex-shrink-0">
+                  ✔
+                </span>
                 <p>Experienced Chefs</p>
               </div>
 
               <div className="flex items-center gap-3">
-                <span className="text-green-600 text-xl">✔</span>
+                <span className="text-green-600 text-xl flex-shrink-0">
+                  ✔
+                </span>
                 <p>Friendly Customer Service</p>
               </div>
 
             </div>
 
+            {/* Button */}
             <div className="mt-10">
               <Button>Learn More</Button>
             </div>
