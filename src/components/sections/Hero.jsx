@@ -32,7 +32,10 @@ function Hero() {
 
             {/* Buttons */}
             <div className="flex flex-wrap gap-4 mt-8">
-              <Button>View Menu</Button>
+              <a 
+              href="#menu">
+                <Button>View Menu</Button>
+              </a>
 
               <a
                 href="tel:+94773328510"
